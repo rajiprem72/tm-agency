@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Catalogue | Thiruchendur Murugan Agency</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/config.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="index.html">M/S Thiruchendur Murugan Agency<small>Wholesale Ordering Portal</small></a>
+  <nav class="navlinks"><a href="index.html">Home</a><a href="customer-register.html">Register</a><a href="customer-login.html">Shopkeeper Login</a><a href="admin/dashboard.html">Owner</a></nav>
+</div></header>
+<main class="container">
+<section class="card"><h1>Wholesale Product Catalogue</h1><p class="muted">Select the quantities required. Leave quantity blank or enter zero for items you do not need.</p>
+<div class="field"><label>Search products</label><input id="product-search" placeholder="Search by English name, Tamil name or category"></div>
+<div class="notice">Sample catalogue preview. Live product rates and availability will load from Google Sheets after backend connection.</div>
+<div id="product-list"></div>
+<div class="summary-bar"><div><small>Selected products: <strong id="cart-count">0</strong></small><div><strong>Estimated total: <span id="cart-total">₹0.00</span></strong></div></div><a class="btn" href="checkout.html">Continue to Checkout</a></div>
+</section>
+</main><footer class="footer">M/S Thiruchendur Murugan Agency · Rameshwaram · <span data-current-year></span></footer></body></html>

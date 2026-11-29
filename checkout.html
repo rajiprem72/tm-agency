@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout | Thiruchendur Murugan Agency</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/config.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="index.html">M/S Thiruchendur Murugan Agency<small>Wholesale Ordering Portal</small></a>
+  <nav class="navlinks"><a href="index.html">Home</a><a href="customer-register.html">Register</a><a href="customer-login.html">Shopkeeper Login</a><a href="admin/dashboard.html">Owner</a></nav>
+</div></header>
+<main class="container">
+<div class="narrow"><section class="card"><h1>Review & Checkout</h1><p class="muted">Confirm your delivery address and apply an owner-issued coupon if available.</p><div id="notice" class="notice" hidden></div>
+<form id="checkout-form">
+ <div class="field"><label>Registered Mobile Number *</label><input name="mobileNumber" type="tel" required></div>
+ <div class="field"><label>Delivery Address *</label><select name="deliveryAddressId" required><option value="">Select saved address (available after login integration)</option></select></div>
+ <div class="field"><label>Coupon Code</label><div class="form-grid"><input id="coupon-code" name="couponCode" placeholder="Enter coupon code"><button type="button" class="btn secondary" id="apply-coupon">Apply Coupon</button></div></div>
+ <div class="card"><h3>Order summary</h3><p>Subtotal: <strong id="subtotal-value">₹0.00</strong></p><p>Delivery: <strong>Free</strong></p><p class="muted">Final discount, GST breakup and payable amount will be calculated by the backend.</p></div>
+ <button class="btn success full" type="submit">Proceed to Razorpay Payment</button>
+</form></section></div>
+</main><footer class="footer">M/S Thiruchendur Murugan Agency · Rameshwaram · <span data-current-year></span></footer></body></html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopkeeper Login | Thiruchendur Murugan Agency</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/config.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="index.html">M/S Thiruchendur Murugan Agency<small>Wholesale Ordering Portal</small></a>
+  <nav class="navlinks"><a href="index.html">Home</a><a href="customer-register.html">Register</a><a href="customer-login.html">Shopkeeper Login</a><a href="admin/dashboard.html">Owner</a></nav>
+</div></header>
+<main class="container">
+<div class="narrow"><section class="card"><h1>Shopkeeper Login</h1><p class="muted">Enter the registered mobile number, email and your 4-digit PIN.</p><div id="notice" class="notice" hidden></div>
+<form id="login-form">
+ <div class="field"><label>Mobile Number *</label><input name="mobileNumber" type="tel" required></div>
+ <div class="field"><label>Email ID *</label><input name="emailId" type="email" required></div>
+ <div class="field"><label>4-digit PIN *</label><input name="pin" type="password" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required autocomplete="current-password"></div>
+ <button class="btn full" type="submit">Login</button>
+</form><p class="muted">New shopkeeper? <a href="customer-register.html">Register here</a>.</p></section></div>
+</main><footer class="footer">M/S Thiruchendur Murugan Agency · Rameshwaram · <span data-current-year></span></footer></body></html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopkeeper Registration | Thiruchendur Murugan Agency</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/config.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="index.html">M/S Thiruchendur Murugan Agency<small>Wholesale Ordering Portal</small></a>
+  <nav class="navlinks"><a href="index.html">Home</a><a href="customer-register.html">Register</a><a href="customer-login.html">Shopkeeper Login</a><a href="admin/dashboard.html">Owner</a></nav>
+</div></header>
+<main class="container">
+<div class="narrow"><section class="card"><h1>Shopkeeper Registration</h1><p class="muted">Submit your shop details. Ordering access will be enabled after owner approval.</p><div id="notice" class="notice" hidden></div>
+<form id="register-form">
+ <div class="field"><label>Shop Name *</label><input name="shopName" required></div>
+ <div class="field"><label>Owner / Contact Person Name *</label><input name="contactPersonName" required></div>
+ <div class="form-grid">
+  <div class="field"><label>Mobile Number *</label><input name="mobileNumber" type="tel" required pattern="[0-9+ -]{8,15}"></div>
+  <div class="field"><label>WhatsApp Number *</label><input name="whatsAppNumber" type="tel" required></div>
+ </div>
+ <div class="field"><label>Email ID *</label><input name="emailId" type="email" required></div>
+ <div class="field"><label>4-digit PIN *</label><input name="pin" type="password" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required autocomplete="new-password"><small>Create a PIN to access your order history. Do not share it.</small></div>
+ <h3>Primary shop / delivery address</h3>
+ <div class="field"><label>Address line 1 *</label><input name="addressLine1" required></div>
+ <div class="field"><label>Address line 2</label><input name="addressLine2"></div>
+ <div class="form-grid">
+  <div class="field"><label>Village / Town *</label><input name="villageOrTown" required></div>
+  <div class="field"><label>District *</label><input name="district" required></div>
+  <div class="field"><label>State *</label><input name="state" value="Tamil Nadu" required></div>
+  <div class="field"><label>PIN Code *</label><input name="pinCode" inputmode="numeric" pattern="[0-9]{6}" required></div>
+ </div>
+ <button class="btn full" type="submit">Submit Registration</button>
+</form></section></div>
+</main><footer class="footer">M/S Thiruchendur Murugan Agency · Rameshwaram · <span data-current-year></span></footer></body></html>
